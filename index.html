@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#080f1d;color:#edf2fa;font:15px/1.53 system-ui,sans-serif;color-scheme:dark;--mint:#7de5ce;--mut:#a3b4ca;--line:#26374e}main{max-width:1380px;margin:auto;padding:0 4vw 64px}header,.row,nav,.tools,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}header{padding:22px 0;border-bottom:1px solid var(--line)}.logo{font:28px Georgia;letter-spacing:-1px;display:flex;align-items:center;gap:10px}nav{gap:4px}button,input,select,textarea,.btn{font:inherit;color:inherit;border:1px solid #334561;border-radius:9px;padding:9px 13px;background:#131f32;max-width:100%}button,.btn,select,input[type=range]{cursor:pointer}button:hover,.btn:hover{border-color:var(--mint);color:var(--mint)}nav button{background:none;border-color:transparent;color:var(--mut)}nav .active,.on{color:var(--mint);background:#163338}.primary{background:var(--mint);color:#092020;border:0;font-weight:650}.primary:hover{color:#07151c;background:#aff9e8}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia;font-weight:400;letter-spacing:-.035em}h1{font-size:clamp(33px,4vw,54px)}h2{font-size:32px;line-height:1.15;margin:8px 0}h3{font-size:17px}small,.tag,.mono,time{font:12px/1.5 Consolas,monospace;letter-spacing:.07em;color:var(--mut)}.tag{text-transform:uppercase;color:var(--mint);letter-spacing:.14em}.title{margin:26px 0 20px}.grid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(305px,1fr);gap:18px}.card{background:#101b2d;border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0}.pad{padding:22px}.mut,p,summary,label{color:var(--mut)}p{margin:9px 0 15px}a,.mint{color:var(--mint)}.amber{color:#ffc78e}canvas{width:100%;display:block}#map{height:355px;cursor:crosshair}#curve{height:116px}#pic{max-height:60vh;object-fit:contain;background:black}input[type=range]{padding:0;accent-color:var(--mint);min-width:50px;flex:1}time{font-size:24px;color:white;letter-spacing:0}.scrub{padding:12px 20px;background:#101b2d}.scrub .row{flex-wrap:nowrap}.tools{margin:20px 0 14px}.tools input{flex:1;min-width:150px}.target{display:grid;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;border-radius:0;grid-template-columns:1.4fr 1fr 1fr 54px;align-items:center;gap:9px;padding:14px 18px}.target.on{background:#183339;box-shadow:inset 3px 0 var(--mint)}.target b{font-weight:580}.target small,small{display:block;letter-spacing:.02em}.bar{height:23px;display:flex;gap:1px}.bar i{flex:1;background:#24334a;border-radius:2px}.bar .yes{background:#489d98}.bar .best{background:var(--mint)}.stats{display:flex;gap:12px;justify-content:space-between;margin:16px 0}.stats b{font-size:20px;font-weight:500}.rule{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.wide{width:100%}.stack>*+*{margin-top:12px}.list{max-height:535px;overflow:auto}.tip{background:#192942;padding:16px;border-radius:12px;margin:14px 0}.tip p:last-child{margin-bottom:0}.lab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px}summary{cursor:pointer}footer{margin-top:30px;font-size:13px;color:var(--mut)}[hidden]{display:none!important}.mask{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px}.mask input{width:100%}.tiny{font-size:13px;padding:6px 10px}.top{align-items:start}#focus{scroll-margin-top:10px}#status{font-size:13px}#info{overflow-wrap:anywhere}textarea{width:100%}button:disabled{opacity:.5}
 @media(max-width:920px){.grid{grid-template-columns:1fr}#focus{grid-row:2}.below{grid-row:3}header{gap:16px}#map{height:315px}.title{margin:18px 0}.target{grid-template-columns:1.3fr 1fr 48px;padding:12px}.bar{display:none}.pad{padding:17px}nav button{padding:7px 9px;font-size:14px}main{padding:0 3vw 40px}.scrub{padding:10px}.row{gap:8px}.scrub time{font-size:20px}.logo{font-size:25px}}@media(min-width:921px){#focus{grid-area:1/2/3/3;align-self:start;position:sticky;top:10px}}
-.gLayout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:18px;margin-top:18px}#web{position:relative;min-height:480px;background:radial-gradient(ellipse at center,#17314a,#080d1d);overflow:hidden}#web svg{position:absolute;inset:0;width:100%;height:100%}#web .gn{position:absolute;transform:translate(-50%,-50%);border:none;background:none;width:31%;padding:0;text-align:center;white-space:normal;font-size:12px;line-height:1.25;color:#dbeaff}#web .gn b{display:grid;place-items:center;overflow:hidden;margin:0 auto 6px;border-radius:50%;width:clamp(58px,7vw,86px);aspect-ratio:1;background:radial-gradient(circle at 32% 27%,#37547b,#10213a);border:1px solid #8bb6d5;box-shadow:0 0 20px #6ccef328;font-size:11px}#web .gn:hover b,#web .centre b{border:2px solid #78efd5;box-shadow:0 0 32px #68e7d449}#web .centre b{width:clamp(78px,10vw,115px)}.gn img,#gGallery img{width:100%;height:100%;object-fit:cover}#gGallery{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}#gGallery button{padding:3px}#gGallery img{width:78px;height:68px;border-radius:6px;display:block}#gGallery small{display:block}header,nav{flex-wrap:wrap}#gMsg{color:var(--mint)}@media(max-width:850px){.gLayout{grid-template-columns:1fr}#web{min-height:425px}nav button{font-size:12px;padding:7px}}</style>
+.gLayout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:18px;margin-top:18px}#web{position:relative;min-height:480px;background:radial-gradient(ellipse at center,#17314a,#080d1d);overflow:hidden}#web svg{position:absolute;inset:0;width:100%;height:100%}#web .gn{position:absolute;transform:translate(-50%,-50%);border:none;background:none;width:31%;padding:0;text-align:center;white-space:normal;font-size:12px;line-height:1.25;color:#dbeaff}#web .gn b{display:grid;place-items:center;overflow:hidden;margin:0 auto 6px;border-radius:50%;width:clamp(58px,7vw,86px);aspect-ratio:1;background:radial-gradient(circle at 32% 27%,#37547b,#10213a);border:1px solid #8bb6d5;box-shadow:0 0 20px #6ccef328;font-size:11px}#web .gn:hover b,#web .centre b{border:2px solid #78efd5;box-shadow:0 0 32px #68e7d449}#web .centre b{width:clamp(78px,10vw,115px)}.gn img,#gGallery img{width:100%;height:100%;object-fit:cover}#gGallery{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}#gGallery button{padding:3px}#gGallery img{width:78px;height:68px;border-radius:6px;display:block}#gGallery small{display:block}header,nav{flex-wrap:wrap}#gMsg{color:var(--mint)}@media(max-width:850px){.gLayout{grid-template-columns:1fr}#web{min-height:425px}nav button{font-size:12px;padding:7px}}#web.network{touch-action:none;user-select:none;cursor:grab;min-height:clamp(470px,65vh,810px)}#web.network:active{cursor:grabbing}#gPlane{position:absolute;left:0;top:0;transform-origin:0 0}#web #gPlane svg{overflow:visible;width:1px;height:1px;pointer-events:none}#web #gPlane .gn{width:150px;font-size:13px;text-shadow:0 1px 4px #060a14;background:transparent}#web #gPlane .gn b{width:66px;height:66px;font-size:12px;background:#18324d}#web #gPlane .centre b{width:82px;height:82px;color:#94ffe1;background:#134441}#web #gPlane .hub{color:#ffcf97}#web #gPlane .hub b{border:1px dashed #eeb978;color:#ffd096;font-size:28px;background:#392d2b;width:50px;height:50px}#web #gPlane .gn img{pointer-events:none;min-height:0}#gTools[hidden]{display:none}</style>
 <main><header><div class=logo><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#7de5ce" stroke-width="1.6"><circle cx="20" cy="20" r="18"/><path d="M3 25 Q14 4 36 23 M4 29 H36 M9 33 H31"/><path fill="#7de5ce" d="M24 5l1.6 6L31 13l-5.4 1.5L24 21l-1.6-6.5L17 13l5.4-2z"/></svg>Eastlight</div><nav><button class=active>Night planner</button><button>Image lab</button><button>Logbook</button><button>Horizon</button><button>Sky graph</button></nav><small>EAST SKY &nbsp; / &nbsp; S30 PRO</small></header><details class="card pad" id=siteD open><summary id=siteStatus>Set observing location</summary>
 <p>Enter approximate coordinates in decimal degrees. Use negative values for south and west. Times use your device’s time zone.</p>
 <form id=siteForm autocomplete=off><div class=row style="flex-wrap:wrap;gap:14px">
@@ -41,17 +41,17 @@
 <p>Assumes independent Gaussian background noise and a small fractional error. Source shot noise, correlated stacking noise and uncertain gain are not explicitly modelled. The extra error is a sensitivity check. Use a linear, unsaturated, preferably calibrated mono or debayered stack. RGB uses luminance. Photos allow exploratory clustering only.</p></details></div>
 <details class="card pad rule"><summary>Measurement notes</summary><p>Reads uncompressed primary FITS images, mono or three RGB planes. Bayer data appear as a mosaic. The display uses a reduced resolution for large files. Statistics sample original luminance values. σ is 1.4826 × median absolute deviation across the scene. The gradient compares four corner medians. Nebulosity, bright objects and vignetting can mimic gradients. Patch values use original pixels. Rendered photos are already processed. These diagnostics do not replace calibrated photometry.</p></details></section>
 <section hidden><div class="title line"><div><div class=tag>02 / Field notes</div><h1>Logbook</h1></div><div class=row><button id=exportLog>Export JSON</button><label class=btn>Import JSON<input hidden type=file id=importLog accept=".json"></label></div></div><div class=lab><div class="card pad stack"><h2>Record a session</h2><select id=object class=wide></select><label class=line>Evening<input type=date id=when></label><label class=line>Integration (min)<input type=number min=1 max=1440 id=mins value=45></label><label class=line>LP during capture<select id=actualLP><option value="">Unknown</option><option value=on>ON · dual-band</option><option value=off>OFF · IR-cut</option></select></label><textarea rows=4 id=notes placeholder="Filter, seeing, surprises…"></textarea><button class=primary id=save>Save session</button><div id=message></div></div><div id=logs class="card pad"></div></div><div class="card pad rule"><h3>Previously photographed</h3><p>Mark targets you have already imaged. Logged sessions also count towards your history.</p><div id=history class=row></div></div></section>
-<section hidden><div class=title><div class=tag>03 / Site calibration</div><h1>Your eastern horizon</h1><p>Set the lowest clear altitude in degrees for each direction. 90° blocks a direction. These first estimates model an example eastern horizon.</p></div><div class="card pad stack"><canvas id=horizon style="height:210px"></canvas><div class=mask id=mask></div><div class=row><button id=reset>Reset estimates</button><button class=primary id=back>Return to sky</button></div><p>Use a compass and inclinometer from the telescope’s position to measure the treetops. Values interpolate between bearings. The western half is excluded. Check the full frame near obstructions.</p></div><div class="card pad rule"><h3>Observing preferences</h3><div class=tools><label>Session length <select id=duration><option>20</option><option>30</option><option selected>45</option><option>60</option><option>90</option><option>120</option></select> min</label><label>Earliest start <select id=earliest></select></label><label>Latest finish <select id=latest></select></label></div><p>Changes save automatically in this browser. Export your logbook to back up sessions and settings.</p></div></section>
+<section hidden><div class=title><div class=tag>03 / Site calibration</div><h1>Your eastern horizon</h1><p>Set the lowest clear altitude in degrees for each direction. 90° blocks a direction. The default treeline is an estimate. Adjust the bearings for your own site. The planner adds 2° of clearance.</p></div><div class="card pad stack"><canvas id=horizon style="height:210px"></canvas><div class=mask id=mask></div><div class=row><button id=reset>Reset treeline</button><button id=flat>Flat 20° horizon</button><button class=primary id=back>Return to sky</button></div><p>Use a compass and inclinometer from the telescope’s position to measure the treetops. Values interpolate between bearings. The western half is excluded. Check the full frame near obstructions.</p></div><div class="card pad rule"><h3>Observing preferences</h3><div class=tools><label>Session length <select id=duration><option>20</option><option>30</option><option selected>45</option><option>60</option><option>90</option><option>120</option></select> min</label><label>Earliest start <select id=earliest></select></label><label>Latest finish <select id=latest></select></label></div><p>Changes save automatically in this browser. Export your logbook to back up sessions and settings.</p></div></section>
 <section hidden id=knowledge>
 <div class="title line"><div><div class=tag>04 / Obsidian atlas</div><h1>Sky graph</h1></div><button id=gPick>Use planner target</button></div>
-<div class="row" style="flex-wrap:wrap"><select id=gSelect aria-label="Explore target" style="max-width:100%"></select><select id=gType aria-label="Connections"><option value=near>Nearby in the sky</option><option value=con>Constellation</option><option value=photo>My photographs</option></select></div>
-<div class=gLayout><div id=web class=card></div><div class="card pad">
+<div class="row" style="flex-wrap:wrap"><select id=gSelect aria-label="Explore target" style="max-width:100%"></select><select id=gType aria-label="Connections"><option value=network>Explore graph</option><option value=near>Nearby in the sky</option><option value=con>Constellation</option><option value=photo>My photographs</option></select></div>
+<div id=gTools><p><span class=mint>Click a target</span> to expand nearby objects. <span class=amber>Gold nodes</span> open constellations. Drag nodes or the background. Scroll to zoom.</p><div class=row style="margin-bottom:12px"><button class=tiny id=gUndo>Undo</button><button class=tiny id=gReset>Restart here</button><button class=tiny id=gMinus aria-label="Zoom out">−</button><button class=tiny id=gPlus aria-label="Zoom in">+</button><button class=tiny id=gFit>Fit graph</button><small id=gCount aria-live=polite></small></div></div><div class=gLayout><div id=web class=card></div><div class="card pad">
 <div id=gCon class=tag></div><h2 id=gName></h2><p id=gInfo></p>
 <button id=gPlan class="tiny on">View in planner</button>
 <div id=gGallery></div>
 <div class=rule><label class=btn>Add photos<input id=gFile type=file accept="image/jpeg,image/png,image/webp" multiple hidden></label> <button class=tiny id=gLab>Use Image lab preview</button></div>
 <p id=gMsg role=status></p><small>JPEG, PNG or WebP. For FITS, open and stretch in Image lab first. Only resized copies are saved in this browser. Keep your originals.</small></div></div>
-<details class="card pad rule"><summary>Obsidian links &amp; photo backup</summary><p>The three nearest neighbours come from Eastlight’s target notes. Constellation view groups the same catalogue by sky region. Select updated Eastlight Markdown notes to reread target links for this visit. This does not edit your vault.</p>
+<details class="card pad rule"><summary>Obsidian links &amp; photo backup</summary><p>Explore graph follows outgoing and incoming links between Eastlight target notes. Solid lines join linked targets and dashed lines join constellation members. Constellation view groups the same catalogue by sky region. Select updated Eastlight Markdown notes to reread target links for this visit. This does not edit your vault.</p>
 <label class=btn>Read target notes<input type=file id=gNotes multiple accept=".md" hidden></label> <button id=gExport>Export photos</button> <label class=btn>Restore photos<input id=gRestore type=file accept=".json" hidden></label><p id=gResult role=status></p></details>
 <dialog id=gZoom style="width:min(95vw,960px);background:#101929;border:1px solid #456;border-radius:18px"><form method=dialog><button>Close</button></form><img style="width:100%;max-height:75vh;object-fit:contain" id=gFull alt="Selected observation"></dialog>
 </section><footer id=foot>Eastlight &nbsp; / &nbsp; Local device time &nbsp; · &nbsp; Private browser storage</footer></main>
@@ -175,10 +175,11 @@ if(mode==='plain')return 0
 let bonus=spiral||gems.includes(o.id)?33:gas?24:o.k==='G'?14:o.k==='R'?10:0
 return bonus+(mode==='gas'&&gas||mode==='arms'&&spiral?40:0)+(seen(o)?0:12)+Math.min(6,o.w/4)-(o.id==='IC 434'?28:0)
 }
-const defaults=()=>({mask:Array(13).fill(20),logs:[],past:[],duration:45,early:18,late:30})
+const defaults=()=>({horizonVersion:2,mask:[88,55,38,32,34,40,43,39,35,40,48,58,88],logs:[],past:[],duration:45,early:18,late:30})
 let cfg=defaults(),frames=[],rank=[],pick,idx=0,wx={},timer,targets=[],forecast='Forecast off',tab=0
 function warn(){$('foot').textContent='Storage unavailable. Export your log before closing.'}
 try{cfg=JSON.parse(localStorage.eastlightPublic1||'null')||cfg}catch{warn()}
+if(!cfg.horizonVersion){if(cfg.mask.every(x=>x===20))cfg.mask=defaults().mask;cfg.horizonVersion=2;save()}
 function save(){try{localStorage.eastlightPublic1=JSON.stringify(cfg)}catch{warn()}}
 const seen=o=>cfg.past.includes(o.id)||cfg.logs.some(l=>l.id===o.id),round=Math.round,deg=x=>round(x)+'°',at=i=>clock(frames[i].t),dir=a=>['N','NE','E','SE','S','SW','W','NW'][round(a/45)%8]
 function limit(a){if(a>180)return 90;let i=Math.floor(a/15),v=a/15-i;return cfg.mask[i]*(1-v)+(cfg.mask[i+1]??90)*v}
@@ -503,13 +504,14 @@ $('save').onclick=()=>{if(!$('when').value||!$('mins').value||!$('mins').checkVa
 $('exportLog').onclick=()=>download(URL.createObjectURL(new Blob([JSON.stringify(cfg,null,2)],{type:'application/json'})),'Eastlight-log.json')
 $('importLog').onchange=async e=>{try{let j=JSON.parse(await e.target.files[0].text()),valid=id=>objects.some(o=>o.id===id)
 if(!Array.isArray(j.mask)||j.mask.length!==13||!j.mask.every(x=>Number.isFinite(x)&&x>=0&&x<=90)||!j.past.every(valid)||!j.logs.every(l=>valid(l.id)&&Number.isInteger(l.min)&&l.min>0&&l.min<=1440&&typeof l.notes==='string'&&typeof l.day==='string')||![20,30,45,60,90,120].includes(j.duration)||!Number.isInteger(j.early)||!Number.isInteger(j.late)||j.early<18||j.late>30||j.late<=j.early)throw Error()
-if(confirm('Replace your current sessions and horizon settings with this backup?')){cfg=j;$('taste').value=cfg.taste||'show';settings();update();$('message').textContent='Backup restored.'}}catch{$('message').textContent='Invalid Eastlight backup.'}e.target.value=''}
+if(confirm('Replace your current sessions and horizon settings with this backup?')){cfg=j;cfg.horizonVersion=2;$('taste').value=cfg.taste||'show';settings();update();$('message').textContent='Backup restored.'}}catch{$('message').textContent='Invalid Eastlight backup.'}e.target.value=''}
 function settings(){
 $('duration').value=cfg.duration;$('earliest').value=cfg.early;$('latest').value=cfg.late
 $('mask').innerHTML=cfg.mask.map((v,i)=>'<label>'+i*15+'° '+dir(i*15)+'<input type=number min=0 max=90 value="'+v+'"></label>').join('')
 $('mask').querySelectorAll('input').forEach((a,i)=>a.onchange=()=>{a.value=cfg.mask[i]=clip(round(+a.value),0,90);save();plan(true);draw(true)})}
 for(let i=18;i<=30;i++){let t=('0'+i%24).slice(-2)+':00';if(i<30)$('earliest').add(new Option(t,i));if(i>18)$('latest').add(new Option(t,i))}
 for(let id of ['duration','earliest','latest'])$(id).onchange=()=>{if(+$('earliest').value>=+$('latest').value){alert('Choose a finish after your start.');return settings()}cfg.duration=+$('duration').value;cfg.early=+$('earliest').value;cfg.late=+$('latest').value;save();plan(true)}
+$('flat').onclick=()=>{cfg.mask=Array(13).fill(20);settings();save();plan(true);draw(true)}
 $('reset').onclick=()=>{cfg.mask=defaults().mask;settings();save();plan(true);draw(true)}
 $('back').onclick=()=>go(0)
 for(let k in types)$('type').add(new Option(types[k],k))
@@ -529,15 +531,127 @@ const db=new Promise((resolve,reject)=>{let req=indexedDB.open('eastlight-photos
 async function tx(method,data){let t=(await db).transaction('shots','readwrite'),r=t.objectStore('shots')[method](data);return new Promise((ok,fail)=>{t.oncomplete=()=>ok(r.result);t.onabort=fail})}
 async function refresh(){try{let arr=await tx('getAll');photos.splice(0,photos.length,...arr.sort((a,b)=>b.time-a.time));drawGraph()}catch{$('gMsg').textContent='Photo storage unavailable. Enable site storage.'}}
 function zoom(p){$('gFull').src=p.src;$('gZoom').showModal()}
-function focusGraph(id){choice.value=id;page=0;$('gMsg').textContent='';drawGraph()}
+const pane=$('web')
+let coords=new Map(),edges=new Map(),trail=[],scale=1,ox=0,oy=0,drag=null,skipClick=false,fitNext=true
+const network=()=>$('gType').value==='network'
+function resetNet(){
+ coords.clear();edges.clear();trail=[];fitNext=true
+}
+function grow(key,record=true){
+ let hub=key.startsWith('@'),prev=choice.value
+ if(!hub)choice.value=key
+ if(!coords.size)coords.set(key,{x:0,y:0})
+ let root=coords.get(key)
+ let before={coords:new Map(coords),edges:new Map(edges),prev}
+ let next=hub?objects.filter(b=>b.con===key.slice(1)).map(b=>b.id):[...new Set([...links[key].near,...objects.filter(b=>links[b.id].near.includes(key)).map(b=>b.id),'@'+byId(key).con])]
+ next.forEach((id,i)=>{
+  if(!coords.has(id)){
+   let pos,score=Infinity
+   for(let ring=1;ring<12&&!pos;ring++){
+    for(let k=0;k<32;k++){
+     let angle=2*Math.PI*(i/next.length+k/32)
+     let x=root.x+Math.sin(angle)*ring*188,y=root.y-Math.cos(angle)*ring*159
+     if([...coords.values()].some(p=>Math.abs(p.x-x)<154&&Math.abs(p.y-y)<125))continue
+     let cost=Math.min(k,32-k)+Math.hypot(x,y)*.002
+     if(cost<score){score=cost;pos={x,y}}
+    }
+   }
+   coords.set(id,pos||{x:root.x+2400,y:root.y})
+  }
+  let tag=[key,id].sort().join('|')
+  if(!edges.has(tag))edges.set(tag,[key,id])
+ })
+ if(before.edges.size!==edges.size){
+  if(record)trail.push(before)
+  fitNext=true
+ }
+}
+function fitNet(){
+ if(!network()||!coords.size||!pane.clientWidth)return
+ let xx=[...coords.values()].map(p=>p.x),yy=[...coords.values()].map(p=>p.y)
+ let l=Math.min(...xx),r=Math.max(...xx),t=Math.min(...yy),b=Math.max(...yy)
+ scale=Math.min(1.22,pane.clientWidth/(r-l+182),pane.clientHeight/(b-t+150))
+ ox=(pane.clientWidth-scale*(l+r))/2;oy=(pane.clientHeight-scale*(t+b))/2
+ fitNext=false;positionNet()
+}
+function positionNet(){
+ let plane=$('gPlane');if(!plane)return
+ plane.style.transform='translate('+ox+'px,'+oy+'px) scale('+scale+')'
+ for(let button of plane.querySelectorAll('button')){
+  let p=coords.get(button.dataset.key)
+  button.style.left=p.x+'px';button.style.top=p.y+'px'
+ }
+ for(let line of plane.querySelectorAll('line')){
+  let [a,b]=edges.get(line.dataset.edge).map(key=>coords.get(key))
+  for(let [k,v] of Object.entries({x1:a.x,y1:a.y,x2:b.x,y2:b.y}))line.setAttribute(k,v)
+ }
+}
+function paintNet(){
+ if(!coords.size)grow(choice.value,false)
+ let layer=document.createElement('div');layer.id='gPlane';pane.append(layer)
+ let lines=document.createElementNS('http://www.w3.org/2000/svg','svg');layer.append(lines)
+ for(let [id,pair] of edges){
+  let line=document.createElementNS(lines.namespaceURI,'line');line.dataset.edge=id
+  line.setAttribute('stroke',pair.some(x=>x.startsWith('@'))?'#eeb978':'#6ebabd')
+  line.setAttribute('stroke-width','1.6')
+  if(pair.some(x=>x.startsWith('@')))line.setAttribute('stroke-dasharray','5 5')
+  lines.append(line)
+ }
+ for(let key of coords.keys()){
+  let hub=key.startsWith('@'),t=document.createElement('button'),icon=document.createElement('b')
+  t.dataset.key=key;t.className='gn'+(key===choice.value?' centre':'')+(hub?' hub':'')
+  let photo=photos.find(p=>p.id===key)
+  if(photo){let im=new Image();im.src=photo.src;im.alt=key;im.draggable=false;icon.append(im)}
+  else icon.textContent=hub?'✧':key
+  t.append(icon,hub?key.slice(1):byId(key).name)
+  t.title=hub?'Expand constellation '+key.slice(1):'Explore '+key
+  t.onclick=e=>{if(skipClick&&e.detail)return;grow(key);$('gMsg').textContent='';drawGraph()}
+  layer.append(t)
+ }
+ $('gUndo').disabled=!trail.length
+ $('gCount').textContent=coords.size+' nodes · '+edges.size+' links'
+ if(fitNext)fitNet()
+ positionNet()
+}
+function magnify(f,x=pane.clientWidth/2,y=pane.clientHeight/2){
+ let s=Math.max(.08,Math.min(3,scale*f))
+ ox=x-(x-ox)*s/scale;oy=y-(y-oy)*s/scale;scale=s;positionNet()
+}
+pane.addEventListener('wheel',e=>{if(network()){e.preventDefault();let r=pane.getBoundingClientRect();magnify(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)}},{passive:false})
+pane.onpointerdown=e=>{
+ if(!network()||e.button!==0)return
+ skipClick=false
+ let key=e.target.closest('button')?.dataset.key
+ drag={x:e.clientX,y:e.clientY,key,id:e.pointerId,p:key?coords.get(key):{x:ox,y:oy}}
+}
+pane.onpointermove=e=>{
+ if(!drag||e.pointerId!==drag.id)return
+ let dx=e.clientX-drag.x,dy=e.clientY-drag.y
+ if(!skipClick&&Math.hypot(dx,dy)<4)return
+ if(!skipClick&&e.isTrusted)pane.setPointerCapture(e.pointerId)
+ skipClick=true
+ if(drag.key)coords.set(drag.key,{x:drag.p.x+dx/scale,y:drag.p.y+dy/scale})
+ else{ox=drag.p.x+dx;oy=drag.p.y+dy}
+ positionNet()
+}
+window.addEventListener('pointerup',()=>drag=null)
+pane.onpointercancel=()=>drag=null
+$('gPlus').onclick=()=>magnify(1.3);$('gMinus').onclick=()=>magnify(1/1.3)
+$('gFit').onclick=fitNet
+$('gReset').onclick=()=>{resetNet();drawGraph()}
+$('gUndo').onclick=()=>{let last=trail.pop();if(last){coords=last.coords;edges=last.edges;choice.value=last.prev;fitNext=true;drawGraph()}}
+new ResizeObserver(()=>{if(network()&&pane.clientWidth)fitNet()}).observe(pane)
+function focusGraph(id){if(network())resetNet();choice.value=id;page=0;$('gMsg').textContent='';drawGraph()}
 function drawGraph(){
 let o=byId(choice.value),mode=$('gType').value,web=$('web'),gal=$('gGallery')
+$('gTools').hidden=!network();web.classList.toggle('network',network())
 let list=mode==='near'?links[o.id].near.map(byId):objects.filter(b=>b!==o&&(mode==='con'?b.con===o.con:photos.some(p=>p.id===b.id)))
 let pages=Math.max(1,Math.ceil(list.length/6));page%=pages
 let nodes=list.slice(page*6,page*6+6)
 web.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>'
 let svg=web.firstChild
 for(let j=0;j<135;j++)svg.insertAdjacentHTML('beforeend','<circle cx="'+(j*71.23%100)+'" cy="'+(j*j*17.31%100)+'" r=".15" fill="#bbdbff" opacity=".38"/>')
+if(network())paintNet();else{
 function node(b,x,y,center){
 let t=document.createElement('button'),icon=document.createElement('b'),p=photos.find(p=>p.id===b.id)
 t.className='gn'+(center?' centre':'');t.style.left=x+'%';t.style.top=y+'%';t.title=b.id+' · '+b.con
@@ -547,7 +661,7 @@ t.append(icon,b.name);t.onclick=()=>center?(p?zoom(p):$('gFile').click()):focusG
 node(o,50,50,true)
 nodes.forEach((b,i)=>{let a=2*Math.PI*i/nodes.length,x=50+34*Math.sin(a),y=50-34*Math.cos(a)
 svg.insertAdjacentHTML('beforeend','<line x1="50" y1="50" x2="'+x+'" y2="'+y+'" stroke="#659ba9" stroke-width=".28" stroke-dasharray="1 .7"/>');node(b,x,y,false)})
-let foot=document.createElement('button');foot.className='tiny';foot.style='position:absolute;bottom:6px;right:8px';foot.textContent=pages>1?'More · '+(page+1)+' / '+pages:list.length+' linked targets';foot.disabled=pages===1;foot.onclick=()=>{page++;drawGraph()};web.append(foot)
+let foot=document.createElement('button');foot.className='tiny';foot.style='position:absolute;bottom:6px;right:8px';foot.textContent=pages>1?'More · '+(page+1)+' / '+pages:list.length+' linked targets';foot.disabled=pages===1;foot.onclick=()=>{page++;drawGraph()};web.append(foot)}
 $('gCon').textContent=o.con+' / '+o.id;$('gName').textContent=o.name;$('gInfo').textContent=morph(o)+' · '+lpHint(o)+' · '+o.id+'. '+o.note
 gal.replaceChildren()
 for(let p of photos.filter(p=>p.id===o.id)){let d=document.createElement('div'),z=document.createElement('button'),im=new Image(),del=document.createElement('button');im.src=p.src;im.alt='Enlarge '+o.id;z.append(im);z.onclick=()=>zoom(p);del.textContent='Remove';del.className='tiny';del.onclick=async()=>{if(confirm('Remove this copy from the graph?')){await tx('delete',p.key);await refresh()}};d.append(z,document.createElement('br'),del);gal.append(d)}
@@ -564,7 +678,7 @@ $('gFile').onchange=async e=>{await add([...e.target.files]);e.target.value=''}
 $('gLab').onclick=()=>{if(!img){$('gMsg').textContent='Open a file in Image lab first.';return}$('pic').toBlob(b=>add([b]))}
 $('gExport').onclick=()=>download(URL.createObjectURL(new Blob([JSON.stringify(photos)],{type:'application/json'})),'Eastlight-photos.json')
 $('gRestore').onchange=async e=>{try{let a=JSON.parse(await e.target.files[0].text());if(!Array.isArray(a)||!a.every(p=>byId(p.id)&&typeof p.key==='string'&&Number.isFinite(p.time)&&/^data:image\/jpeg;base64,[a-z0-9+/=]+$/i.test(p.src)))throw Error();for(let p of a)if(!photos.some(x=>x.key===p.key))await tx('put',p);await refresh();$('gResult').textContent=photos.length+' photos in this browser.'}catch{$('gResult').textContent='Could not restore. Check file and storage.'}e.target.value=''}
-$('gNotes').onchange=async e=>{let n=0;for(let f of e.target.files){let o=objects.find(b=>links[b.id].file+'.md'===f.name);if(!o)continue;let text=await f.text();links[o.id].near=objects.filter(b=>b!==o&&text.includes('[['+links[b.id].file)).map(b=>b.id);n++}$('gResult').textContent=n+' target notes read for this visit.';drawGraph()}
+$('gNotes').onchange=async e=>{let n=0;for(let f of e.target.files){let o=objects.find(b=>links[b.id].file+'.md'===f.name);if(!o)continue;let text=await f.text();links[o.id].near=objects.filter(b=>b!==o&&text.includes('[['+links[b.id].file)).map(b=>b.id);n++}$('gResult').textContent=n+' target notes read for this visit.';resetNet();drawGraph()}
 drawGraph();refresh()
 }
 </script></html>
