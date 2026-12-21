@@ -13,12 +13,14 @@ Eastlight helps you pick a deep-sky target, check when it clears your horizon an
 
 ## Explore the knowledge graph
 
-Try **Sky graph → Explore graph** and select **Snowman Nebula**. Click **M47** to expand its links while keeping Snowman in view. Click the gold **Puppis** node to reveal other targets in that constellation.
+Try **Sky graph → Explore graph** and select **Snowman Nebula**. Click **M47** to inspect its details, then double-click it to reveal more links. The app bundles [Cytoscape.js 3.33.1](https://github.com/cytoscape/cytoscape.js/tree/v3.33.1) locally. Keep `cytoscape.min.js` beside `index.html` when running offline.
 
 | Action | Result |
 | --- | --- |
-| Click a target | Select it and expand its connections. Teal lines show nearby targets and purple lines show other relationships. |
-| Click a gold node | Expand a constellation. Dashed lines show membership. |
+| Click a target | Show photos, notes, coordinates, properties and logged sessions without moving the graph. |
+| Click a gold node | Browse the constellation's members in the details panel. |
+| Double-click or double-tap a node | Reveal connected targets while keeping the existing graph. You can also use **Expand selected**. |
+| Read the links | Teal indicates nearby targets, purple indicates other relationships and dashed gold indicates constellation membership. |
 | Drag a node or the background | Move one target or pan the graph. |
 | Scroll or use + and − | Zoom. **Fit graph** brings everything back into view. |
 | **Undo** or **Restart here** | Reverse an expansion or rebuild around the selected target. |
