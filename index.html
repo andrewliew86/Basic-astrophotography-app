@@ -2,7 +2,18 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#080f1d;color:#edf2fa;font:15px/1.53 system-ui,sans-serif;color-scheme:dark;--mint:#7de5ce;--mut:#a3b4ca;--line:#26374e}main{max-width:1380px;margin:auto;padding:0 4vw 64px}header,.row,nav,.tools,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}header{padding:22px 0;border-bottom:1px solid var(--line)}.logo{font:28px Georgia;letter-spacing:-1px;display:flex;align-items:center;gap:10px}nav{gap:4px}button,input,select,textarea,.btn{font:inherit;color:inherit;border:1px solid #334561;border-radius:9px;padding:9px 13px;background:#131f32;max-width:100%}button,.btn,select,input[type=range]{cursor:pointer}button:hover,.btn:hover{border-color:var(--mint);color:var(--mint)}nav button{background:none;border-color:transparent;color:var(--mut)}nav .active,.on{color:var(--mint);background:#163338}.primary{background:var(--mint);color:#092020;border:0;font-weight:650}.primary:hover{color:#07151c;background:#aff9e8}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia;font-weight:400;letter-spacing:-.035em}h1{font-size:clamp(33px,4vw,54px)}h2{font-size:32px;line-height:1.15;margin:8px 0}h3{font-size:17px}small,.tag,.mono,time{font:12px/1.5 Consolas,monospace;letter-spacing:.07em;color:var(--mut)}.tag{text-transform:uppercase;color:var(--mint);letter-spacing:.14em}.title{margin:26px 0 20px}.grid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(305px,1fr);gap:18px}.card{background:#101b2d;border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0}.pad{padding:22px}.mut,p,summary,label{color:var(--mut)}p{margin:9px 0 15px}a,.mint{color:var(--mint)}.amber{color:#ffc78e}canvas{width:100%;display:block}#map{height:355px;cursor:crosshair}#curve{height:116px}#pic{max-height:60vh;object-fit:contain;background:black}input[type=range]{padding:0;accent-color:var(--mint);min-width:50px;flex:1}time{font-size:24px;color:white;letter-spacing:0}.scrub{padding:12px 20px;background:#101b2d}.scrub .row{flex-wrap:nowrap}.tools{margin:20px 0 14px}.tools input{flex:1;min-width:150px}.target{display:grid;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;border-radius:0;grid-template-columns:1.4fr 1fr 1fr 54px;align-items:center;gap:9px;padding:14px 18px}.target.on{background:#183339;box-shadow:inset 3px 0 var(--mint)}.target b{font-weight:580}.target small,small{display:block;letter-spacing:.02em}.bar{height:23px;display:flex;gap:1px}.bar i{flex:1;background:#24334a;border-radius:2px}.bar .yes{background:#489d98}.bar .best{background:var(--mint)}.stats{display:flex;gap:12px;justify-content:space-between;margin:16px 0}.stats b{font-size:20px;font-weight:500}.rule{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.wide{width:100%}.stack>*+*{margin-top:12px}.list{max-height:535px;overflow:auto}.tip{background:#192942;padding:16px;border-radius:12px;margin:14px 0}.tip p:last-child{margin-bottom:0}.lab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px}summary{cursor:pointer}footer{margin-top:30px;font-size:13px;color:var(--mut)}[hidden]{display:none!important}.mask{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px}.mask input{width:100%}.tiny{font-size:13px;padding:6px 10px}.top{align-items:start}#focus{scroll-margin-top:10px}#status{font-size:13px}#info{overflow-wrap:anywhere}textarea{width:100%}button:disabled{opacity:.5}
 @media(max-width:920px){.grid{grid-template-columns:1fr}#focus{grid-row:2}.below{grid-row:3}header{gap:16px}#map{height:315px}.title{margin:18px 0}.target{grid-template-columns:1.3fr 1fr 48px;padding:12px}.bar{display:none}.pad{padding:17px}nav button{padding:7px 9px;font-size:14px}main{padding:0 3vw 40px}.scrub{padding:10px}.row{gap:8px}.scrub time{font-size:20px}.logo{font-size:25px}}@media(min-width:921px){#focus{grid-area:1/2/3/3;align-self:start;position:sticky;top:10px}}
-.gLayout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:18px;margin-top:18px}#web{position:relative;min-height:480px;background:radial-gradient(ellipse at center,#17314a,#080d1d);overflow:hidden}#web svg{position:absolute;inset:0;width:100%;height:100%}#web .gn{position:absolute;transform:translate(-50%,-50%);border:none;background:none;width:31%;padding:0;text-align:center;white-space:normal;font-size:12px;line-height:1.25;color:#dbeaff}#web .gn b{display:grid;place-items:center;overflow:hidden;margin:0 auto 6px;border-radius:50%;width:clamp(58px,7vw,86px);aspect-ratio:1;background:radial-gradient(circle at 32% 27%,#37547b,#10213a);border:1px solid #8bb6d5;box-shadow:0 0 20px #6ccef328;font-size:11px}#web .gn:hover b,#web .centre b{border:2px solid #78efd5;box-shadow:0 0 32px #68e7d449}#web .centre b{width:clamp(78px,10vw,115px)}.gn img,#gGallery img{width:100%;height:100%;object-fit:cover}#gGallery{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}#gGallery button{padding:3px}#gGallery img{width:78px;height:68px;border-radius:6px;display:block}#gGallery small{display:block}header,nav{flex-wrap:wrap}#gMsg{color:var(--mint)}@media(max-width:850px){.gLayout{grid-template-columns:1fr}#web{min-height:425px}nav button{font-size:12px;padding:7px}}#web.network{touch-action:none;user-select:none;cursor:grab;min-height:clamp(470px,65vh,810px)}#web.network:active{cursor:grabbing}#gPlane{position:absolute;left:0;top:0;transform-origin:0 0}#web #gPlane svg{overflow:visible;width:1px;height:1px;pointer-events:none}#web #gPlane .gn{width:150px;font-size:13px;text-shadow:0 1px 4px #060a14;background:transparent}#web #gPlane .gn b{width:66px;height:66px;font-size:12px;background:#18324d}#web #gPlane .centre b{width:82px;height:82px;color:#94ffe1;background:#134441}#web #gPlane .hub{color:#ffcf97}#web #gPlane .hub b{border:1px dashed #eeb978;color:#ffd096;font-size:28px;background:#392d2b;width:50px;height:50px}#web #gPlane .gn img{pointer-events:none;min-height:0}#gTools[hidden]{display:none}#editor,#connections{width:min(94vw,610px);max-height:90dvh;padding:22px;background:#101c30;color:#eaf1fe;border:1px solid #39516a;border-radius:18px}dialog::backdrop{background:#030916bc}dialog label{display:block;color:#afc4df;font-size:13px;margin:10px 0}dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:5px;box-sizing:border-box}dialog textarea{background:#081526;color:white;font:inherit;padding:9px;border:1px solid #344963;border-radius:9px}.fields,.prop{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.fields label{min-width:0}.prop{grid-template-columns:1fr 1fr auto;gap:6px;margin:7px 0}#labels button{margin:2px;white-space:normal;overflow-wrap:anywhere}#labels{max-height:165px;overflow:auto;margin-bottom:10px}#editError,#linkError{color:#fbc08b}#removeTarget{color:#ffafaf}#removeTarget[hidden]{display:none}#newTarget{margin-top:12px}#web .gn{overflow-wrap:anywhere}#web #gPlane .gn b{overflow-wrap:anywhere}@media(max-width:530px){.fields{grid-template-columns:1fr}dialog input{min-width:0}}</style>
+.gLayout{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(325px,1fr);gap:16px;align-items:start;--pane:clamp(545px,68vh,840px)}
+#web{position:relative;height:var(--pane);overflow:hidden;background:radial-gradient(ellipse at center,#142942,#080d1d);cursor:grab;touch-action:none}
+#web canvas{width:auto;max-width:none}
+#inspector{max-height:var(--pane);overflow:auto;overflow-wrap:anywhere;scrollbar-width:thin}
+#inspector h2{margin:5px 0 10px}#inspector p{margin:9px 0}#gNote,#gSessions p{white-space:pre-wrap}
+#gTarget[hidden],#gCluster[hidden],#gHistory[hidden]{display:none}
+#gGallery{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}#gGallery button{padding:3px}#gGallery img{width:74px;height:60px;object-fit:cover;border-radius:6px;display:block}
+#gGallery>div:first-child{width:100%}#gGallery>div:first-child button:first-child{width:100%}#gGallery>div:first-child img{width:100%;height:175px;object-fit:contain;background:#050a13}
+#gCluster button{display:flex;align-items:center;gap:10px;width:100%;margin:8px 0}#gCluster img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+header,nav{flex-wrap:wrap}#gMsg{color:var(--mint)}#gCount{margin-left:auto}
+@media(max-width:850px){.gLayout{grid-template-columns:minmax(0,1fr);--pane:clamp(345px,50vh,545px)}#inspector{max-height:none}nav button{font-size:12px;padding:7px}}
+#editor,#connections{width:min(94vw,610px);max-height:90dvh;padding:22px;background:#101c30;color:#eaf1fe;border:1px solid #39516a;border-radius:18px}dialog::backdrop{background:#030916bc}dialog label{display:block;color:#afc4df;font-size:13px;margin:10px 0}dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:5px;box-sizing:border-box}dialog textarea{background:#081526;color:white;font:inherit;padding:9px;border:1px solid #344963;border-radius:9px}.fields,.prop{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.fields label{min-width:0}.prop{grid-template-columns:1fr 1fr auto;gap:6px;margin:7px 0}#labels button{margin:2px;white-space:normal;overflow-wrap:anywhere}#labels{max-height:165px;overflow:auto;margin-bottom:10px}#editError,#linkError{color:#fbc08b}#removeTarget{color:#ffafaf}#removeTarget[hidden]{display:none}#newTarget{margin-top:12px}@media(max-width:530px){.fields{grid-template-columns:1fr}dialog input{min-width:0}}</style>
 <main><header><div class=logo><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#7de5ce" stroke-width="1.6"><circle cx="20" cy="20" r="18"/><path d="M3 25 Q14 4 36 23 M4 29 H36 M9 33 H31"/><path fill="#7de5ce" d="M24 5l1.6 6L31 13l-5.4 1.5L24 21l-1.6-6.5L17 13l5.4-2z"/></svg>Eastlight</div><nav><button class=active>Night planner</button><button>Image lab</button><button>Logbook</button><button>Horizon</button><button>Sky graph</button></nav><small>EAST SKY &nbsp; / &nbsp; S30 PRO</small></header><details class="card pad" id=siteD open><summary id=siteStatus>Set observing location</summary>
 <p>Enter approximate coordinates in decimal degrees. Use negative values for south and west. Times use your device’s time zone.</p>
 <form id=siteForm autocomplete=off><div class=row style="flex-wrap:wrap;gap:14px">
@@ -73,15 +84,15 @@
 <button class=primary>Save connection</button>
 <p id=linkError role=status></p>
 <div id=linkRows></div></form></dialog>
-<div id=gTools><p><span class=mint>Click a target</span> to expand nearby objects. <span class=amber>Gold nodes</span> open constellations. Purple lines show labelled connections. Drag nodes or the background. Scroll to zoom.</p><div class=row style="margin-bottom:12px"><button class=tiny id=gUndo>Undo</button><button class=tiny id=gReset>Restart here</button><button class=tiny id=gMinus aria-label="Zoom out">−</button><button class=tiny id=gPlus aria-label="Zoom in">+</button><button class=tiny id=gFit>Fit graph</button><small id=gCount aria-live=polite></small></div></div><div class=gLayout><div id=web class=card></div><div class="card pad">
-<div id=gCon class=tag></div><h2 id=gName></h2><p id=gInfo></p>
+<div id=gTools><p><span class=mint>Click</span> to inspect · <span class=mint>Double-click</span> to expand · Drag to move · Scroll to zoom</p><div class=row style="margin-bottom:12px"><button class="tiny on" id=gExpand>Expand selected</button><button class=tiny id=gUndo>Undo</button><button class=tiny id=gReset>Restart here</button><button class=tiny id=gMinus aria-label="Zoom out">−</button><button class=tiny id=gPlus aria-label="Zoom in">+</button><button class=tiny id=gFit>Fit graph</button><small id=gCount aria-live=polite></small></div></div><div class=gLayout><div id=web class=card aria-label="Interactive sky graph"></div><div class="card pad" id=inspector>
+<div id=gCon class=tag></div><h2 id=gName></h2><div id=gCluster hidden></div><div id=gTarget><p id=gInfo class=mint></p><small id=gCoord></small><div id=gGallery></div><p id=gNote></p><details id=gHistory><summary id=gSummary></summary><div id=gSessions></div></details>
 <div class=row><button id=editTarget>Edit target</button><button id=connect>Connections</button></div><div id=labels class=rule></div><button id=gPlan class="tiny on">View in planner</button>
-<div id=gGallery></div>
 <div class=rule><label class=btn>Add photos<input id=gFile type=file accept="image/jpeg,image/png,image/webp" multiple hidden></label> <button class=tiny id=gLab>Use Image lab preview</button></div>
-<p id=gMsg role=status></p><small>JPEG, PNG or WebP. For FITS, open and stretch in Image lab first. Only resized copies are saved in this browser. Keep your originals.</small></div></div>
+<small>JPEG, PNG or WebP. For FITS, open and stretch in Image lab first. Only resized copies are saved in this browser. Keep your originals.</small></div><p id=gMsg role=status></p></div></div>
 <details class="card pad rule"><summary>Graph &amp; photo backups</summary><p>Graph edits save in this browser. Export targets, properties and connections separately from photos. Restore the graph first on a new device.</p><div class=row><button id=graphExport>Export graph</button><label class=btn>Restore graph<input hidden type=file id=graphRestore accept=".json"></label><button id=gExport>Export photos</button> <label class=btn>Restore photos<input id=gRestore type=file accept=".json" hidden></label></div><p id=gResult role=status></p></details>
 <dialog id=gZoom style="width:min(95vw,960px);background:#101929;border:1px solid #456;border-radius:18px"><form method=dialog><button>Close</button></form><img style="width:100%;max-height:75vh;object-fit:contain" id=gFull alt="Selected observation"></dialog>
 </section><footer id=foot>Eastlight &nbsp; / &nbsp; Local device time &nbsp; · &nbsp; Private browser storage</footer></main>
+<script src="cytoscape.min.js"></script>
 <script>
 const $=id=>document.getElementById(id),D=Math.PI/180,s=x=>Math.sin(x*D),c=x=>Math.cos(x*D),atan=(y,x)=>Math.atan2(y,x)/D,wrap=x=>(x%360+360)%360,clip=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),asin=x=>Math.asin(clip(x,-1,1))/D
 let site={lat:0,lon:0},siteSet=false,remembered=false
@@ -560,7 +571,7 @@ $('rad').onchange=$('thr').onchange=$('run').onclick=measure
 $('csv').onclick=()=>{let rows=['star_id,x_px,y_px,peak,sky_per_px,net_flux,sky_error,rms_radius_px,group,clipped,radius_px,threshold_sigma,processed_photo',...catalog.map((p,i)=>[i+1,p.x,p.y,p.peak,p.bg,p.flux,p.err,p.rms,p.group+1,p.clipped,runMeta.r,runMeta.cut,!!img.photo].join(','))];download(URL.createObjectURL(new Blob([rows.join('\n')],{type:'text/csv'})),'Eastlight-stars.csv')}
 window.addEventListener('resize',paintScience)
 
-function go(i){stop();tab=i;document.querySelectorAll('section').forEach((a,j)=>a.hidden=i!==j);document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('active',j===i));if(!i)show();if(i===1&&!img)demo();else if(i===1)paintScience();if(i===2)logs();if(i===3)draw(true);window.scrollTo(0,0)}
+function go(i){stop();tab=i;document.querySelectorAll('section').forEach((a,j)=>a.hidden=i!==j);document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('active',j===i));if(!i)show();if(i===1&&!img)demo();else if(i===1)paintScience();if(i===2)logs();if(i===3)draw(true);if(i===4)window.updateGraphPanel?.();window.scrollTo(0,0)}
 document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>go(i))
 function logs(){
 $('logs').innerHTML='<div class=tag>'+cfg.logs.length+' sessions · '+cfg.logs.reduce((a,b)=>a+b.min,0)+' min</div><h2>'+objects.filter(seen).length+' / '+objects.length+' explored</h2>'
@@ -593,7 +604,7 @@ $('gotoScience').onclick=$('jumpLab').onclick
 
 {
 const byId=id=>objects.find(o=>o.id===id), photos=[], choice=$('gSelect')
-let page=0
+
 for(let o of [...objects].sort((a,b)=>a.name.localeCompare(b.name)))choice.add(new Option(o.name+' · '+o.id,o.id))
 choice.value='Sh2-302'
 const db=new Promise((resolve,reject)=>{let req=indexedDB.open('eastlight-photos-v1',1);req.onupgradeneeded=()=>req.result.createObjectStore('shots',{keyPath:'key'});req.onsuccess=()=>resolve(req.result);req.onerror=reject})
@@ -602,140 +613,160 @@ let photosReady=false
 async function refresh(){try{let arr=await tx('getAll');photosReady=true;photos.splice(0,photos.length,...arr.sort((a,b)=>b.time-a.time));drawGraph()}catch{$('gMsg').textContent='Photo storage unavailable. Enable site storage.'}}
 function zoom(p){$('gFull').src=p.src;$('gZoom').showModal()}
 const pane=$('web')
-let coords=new Map(),edges=new Map(),trail=[],scale=1,ox=0,oy=0,drag=null,skipClick=false,fitNext=true
-const network=()=>$('gType').value==='network'
-function resetNet(){
- coords.clear();edges.clear();trail=[];fitNext=true
+let cy,active=choice.value,trail=[],lastTap='',tapTime=0
+const hub=id=>id.startsWith('@')
+const members=id=>objects.filter(o=>o.con===id.slice(1)).map(o=>o.id)
+const connected=id=>hub(id)?members(id):[...adjacent(id),'@'+byId(id).con]
+const graphStyle=[
+ {selector:'node',style:{width:72,height:72,'background-color':'#163753','border-width':2,'border-color':'#729bc7','background-fit':'cover','background-clip':'node',label:'data(title)','font-family':'system-ui','font-size':15,'font-weight':600,color:'#f2f6ff','text-valign':'bottom','text-margin-y':8,'text-wrap':'wrap','text-max-width':160,'text-background-color':'#0a1526','text-background-opacity':.93,'text-background-padding':3,'text-background-shape':'roundrectangle','text-events':'yes','overlay-opacity':0}},
+ {selector:'node.group',style:{'background-color':'#493728','border-color':'#f4bb74','color':'#ffce8b','border-style':'dashed',width:60,height:60}},
+ {selector:'node.current',style:{'border-color':'#83f7d8','border-width':4,'underlay-color':'#64efc9','underlay-opacity':.15,'underlay-padding':7,'color':'#9dffe5'}},
+ {selector:'edge',style:{width:1.8,'line-color':'#548d9c','curve-style':'straight','opacity':.9}},
+ {selector:'edge.group',style:{'line-color':'#dda964','line-style':'dashed'}},
+ {selector:'edge.linked',style:{'line-color':'#c2a4ff','width':2.5}}
+]
+function imageFor(id){
+ let shot=photos.find(p=>p.id===id)
+ if(shot)return shot.src
+ let label=hub(id)?'✧':id.length>12?id.slice(0,11)+'…':id
+ let svg='<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180"><text x="90" y="91" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="'+(hub(id)?90:Math.min(38,238/label.length))+'" fill="'+(hub(id)?'#ffce8b':'#edfaff')+'">'+label+'</text></svg>'
+ return 'data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(svg)))
 }
-function grow(key,record=true){
- let hub=key.startsWith('@'),prev=choice.value
- if(!hub)choice.value=key
- if(!coords.size)coords.set(key,{x:0,y:0})
- let root=coords.get(key)
- let before={coords:new Map(coords),edges:new Map(edges),prev}
- let next=hub?objects.filter(b=>b.con===key.slice(1)).map(b=>b.id):[...adjacent(key),'@'+byId(key).con]
- next.forEach((id,i)=>{
-  if(!coords.has(id)){
-   let pos,score=Infinity
-   for(let ring=1;ring<12&&!pos;ring++){
-    for(let k=0;k<32;k++){
-     let angle=2*Math.PI*(i/next.length+k/32)
-     let x=root.x+Math.sin(angle)*ring*188,y=root.y-Math.cos(angle)*ring*159
-     if([...coords.values()].some(p=>Math.abs(p.x-x)<154&&Math.abs(p.y-y)<125))continue
-     let cost=Math.min(k,32-k)+Math.hypot(x,y)*.002
-     if(cost<score){score=cost;pos={x,y}}
-    }
-   }
-   coords.set(id,pos||{x:root.x+2400,y:root.y})
-  }
-  let tag=[key,id].sort().join('|')
-  if(!edges.has(tag))edges.set(tag,[key,id])
+function createGraph(){
+ if(cy||!pane.clientWidth)return
+ if(!window.cytoscape){pane.textContent='Graph library unavailable. Reload to retry.';return}
+ cy=cytoscape({container:pane,layout:{name:'preset'},style:graphStyle,minZoom:.14,maxZoom:3,wheelSensitivity:.33,boxSelectionEnabled:false,autounselectify:true})
+ cy.on('tap','node',e=>{
+  let id=e.target.id(),now=performance.now(),twice=lastTap===id&&now-tapTime<380
+  lastTap=twice?'':id;tapTime=now
+  inspect(id)
+  if(twice)expand(id)
  })
- if(before.edges.size!==edges.size){
-  if(record)trail.push(before)
-  fitNext=true
- }
+ cy.on('dragfree','node',routeLinks)
+ cy.on('drag','node',()=>lastTap='')
+ cy.on('tap',e=>{if(e.target===cy)lastTap=''})
+ cy.on('mouseover','node',()=>pane.style.cursor='pointer')
+ cy.on('mouseout','node',()=>pane.style.cursor='grab')
+}
+function addNode(id,position){
+ let title=hub(id)?id.slice(1):byId(id).name
+ let n=cy.add({data:{id,title:title.length>34?title.slice(0,32)+'…':title},position,classes:hub(id)?'group':''})
+ n.style('background-image',imageFor(id))
+}
+function routeLinks(){
+ const points=cy.nodes().map(n=>({key:n.id(),...n.position()}))
+ cy.batch(()=>cy.edges().forEach(e=>{
+  let a=e.source(),b=e.target(),p=a.position(),q=b.position()
+  let dx=q.x-p.x,dy=q.y-p.y,length=Math.hypot(dx,dy)||1
+  let obstacles=points.filter(o=>o.key!==a.id()&&o.key!==b.id()).map(o=>{
+   let x=o.x-p.x,y=o.y-p.y
+   return {fraction:(x*dx+y*dy)/(length*length),distance:(dx*y-dy*x)/length}
+  }).filter(o=>o.fraction>0&&o.fraction<1)
+  let bend=[0,165,-165,290,-290].find(d=>obstacles.every(o=>Math.abs(o.distance-2*d*o.fraction*(1-o.fraction))>64))||0
+  if(bend)e.style({'curve-style':'unbundled-bezier','control-point-distances':[bend],'control-point-weights':[.5]})
+  else e.style('curve-style','straight')
+ }))
 }
 function fitNet(){
- if(!network()||!coords.size||!pane.clientWidth)return
- let xx=[...coords.values()].map(p=>p.x),yy=[...coords.values()].map(p=>p.y)
- let l=Math.min(...xx),r=Math.max(...xx),t=Math.min(...yy),b=Math.max(...yy)
- scale=Math.min(1.22,pane.clientWidth/(r-l+182),pane.clientHeight/(b-t+150))
- ox=(pane.clientWidth-scale*(l+r))/2;oy=(pane.clientHeight-scale*(t+b))/2
- fitNext=false;positionNet()
+ if(!cy||!pane.clientWidth||!cy.nodes().length)return
+ cy.resize();cy.fit(cy.elements(),24)
+ if(cy.zoom()>1.24){cy.zoom(1.24);cy.center()}
 }
-function positionNet(){
- let plane=$('gPlane');if(!plane)return
- plane.style.transform='translate('+ox+'px,'+oy+'px) scale('+scale+')'
- for(let button of plane.querySelectorAll('button')){
-  let p=coords.get(button.dataset.key)
-  button.style.left=p.x+'px';button.style.top=p.y+'px'
- }
- for(let line of plane.querySelectorAll('line')){
-  let [a,b]=edges.get(line.dataset.edge).map(key=>coords.get(key))
-  for(let [k,v] of Object.entries({x1:a.x,y1:a.y,x2:b.x,y2:b.y}))line.setAttribute(k,v)
- }
-}
-function paintNet(){
- if(!coords.size)grow(choice.value,false)
- let layer=document.createElement('div');layer.id='gPlane';pane.append(layer)
- let lines=document.createElementNS('http://www.w3.org/2000/svg','svg');layer.append(lines)
- for(let [id,pair] of edges){
-  let line=document.createElementNS(lines.namespaceURI,'line');line.dataset.edge=id
-  line.setAttribute('stroke',pair.some(x=>x.startsWith('@'))?'#eeb978':relations.get(id)==='Nearby'?'#6ebabd':'#c8a3ff')
-  line.setAttribute('stroke-width','1.6')
-  if(pair.some(x=>x.startsWith('@')))line.setAttribute('stroke-dasharray','5 5')
-  lines.append(line)
- }
- for(let key of coords.keys()){
-  let hub=key.startsWith('@'),t=document.createElement('button'),icon=document.createElement('b')
-  t.dataset.key=key;t.className='gn'+(key===choice.value?' centre':'')+(hub?' hub':'')
-  let photo=photos.find(p=>p.id===key)
-  if(photo){let im=new Image();im.src=photo.src;im.alt=key;im.draggable=false;icon.append(im)}
-  else icon.textContent=hub?'✧':key
-  t.append(icon,hub?key.slice(1):byId(key).name)
-  t.title=hub?'Expand constellation '+key.slice(1):'Explore '+key
-  t.onclick=e=>{if(skipClick&&e.detail)return;grow(key);$('gMsg').textContent='';drawGraph()}
-  layer.append(t)
- }
+function refreshSelection(){
+ if(!cy)return
+ cy.nodes().removeClass('current');cy.getElementById(active).addClass('current')
  $('gUndo').disabled=!trail.length
- $('gCount').textContent=coords.size+' nodes · '+edges.size+' links'
- if(fitNext)fitNet()
- positionNet()
+ $('gCount').textContent=cy.nodes().length+' nodes · '+cy.edges().length+' links'
 }
-function magnify(f,x=pane.clientWidth/2,y=pane.clientHeight/2){
- let s=Math.max(.08,Math.min(3,scale*f))
- ox=x-(x-ox)*s/scale;oy=y-(y-oy)*s/scale;scale=s;positionNet()
+function expand(id,initial=false){
+ if(!cy||!cy.getElementById(id).length)return
+ let origin=cy.getElementById(id).position(),next=connected(id),mode=$('gType').value
+ if(initial&&mode==='con')next=members('@'+byId(id).con).filter(k=>k!==id)
+ if(initial&&mode==='near')next=adjacent(id)
+ if(initial&&mode==='photo')next=[...new Set(photos.map(p=>p.id))].filter(k=>k!==id&&byId(k))
+ let added=[],positions=cy.nodes().map(n=>n.position())
+ cy.batch(()=>{
+ next.forEach((key,i)=>{
+  if(!cy.getElementById(key).length){
+   let pos
+   for(let ring=1;ring<=32&&!pos;ring++){
+    for(let j=0;j<48;j++){
+     let a=2*Math.PI*(i/next.length+(j%2?-1:1)*Math.ceil(j/2)/48)
+     let x=origin.x+ring*215*Math.sin(a),y=origin.y-ring*180*Math.cos(a)
+     if(positions.some(p=>Math.abs(p.x-x)<177&&Math.abs(p.y-y)<151))continue
+     pos={x,y};break
+    }
+   }
+   if(!pos)pos={x:Math.max(...positions.map(p=>p.x))+200,y:origin.y}
+   addNode(key,pos);positions.push(pos);added.push(key)
+  }
+  let tag='edge:'+pairKey(id,key)
+  if(!cy.getElementById(tag).length){
+   let group=hub(id)||hub(key)||initial&&mode==='con',label=relations.get(pairKey(id,key))
+   cy.add({data:{id:tag,source:id,target:key},classes:group?'group':label&&label!=='Nearby'?'linked':''});added.push(tag)
+  }
+ })
+ })
+ if(added.length){if(!initial)trail.push({id,added});routeLinks();fitNet()}
+ else if(!initial)$('gMsg').textContent='All connections for this node are visible.'
+ refreshSelection()
 }
-pane.addEventListener('wheel',e=>{if(network()){e.preventDefault();let r=pane.getBoundingClientRect();magnify(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)}},{passive:false})
-pane.onpointerdown=e=>{
- if(!network()||e.button!==0)return
- skipClick=false
- let key=e.target.closest('button')?.dataset.key
- drag={x:e.clientX,y:e.clientY,key,id:e.pointerId,p:key?coords.get(key):{x:ox,y:oy}}
+function inspect(id){
+ active=id;$('inspector').scrollTop=0
+ if(!hub(id))choice.value=id
+ $('gMsg').textContent=''
+ refreshSelection();details()
 }
-pane.onpointermove=e=>{
- if(!drag||e.pointerId!==drag.id)return
- let dx=e.clientX-drag.x,dy=e.clientY-drag.y
- if(!skipClick&&Math.hypot(dx,dy)<4)return
- if(!skipClick&&e.isTrusted)pane.setPointerCapture(e.pointerId)
- skipClick=true
- if(drag.key)coords.set(drag.key,{x:drag.p.x+dx/scale,y:drag.p.y+dy/scale})
- else{ox=drag.p.x+dx;oy=drag.p.y+dy}
- positionNet()
+function resetNet(){
+ trail=[];lastTap='';active=choice.value
+ if(cy)cy.elements().remove()
 }
-window.addEventListener('pointerup',()=>drag=null)
-pane.onpointercancel=()=>drag=null
-$('gPlus').onclick=()=>magnify(1.3);$('gMinus').onclick=()=>magnify(1/1.3)
-$('gFit').onclick=fitNet
-$('gReset').onclick=()=>{resetNet();drawGraph()}
-$('gUndo').onclick=()=>{let last=trail.pop();if(last){coords=last.coords;edges=last.edges;choice.value=last.prev;fitNext=true;drawGraph()}}
-new ResizeObserver(()=>{if(network()&&pane.clientWidth)fitNet()}).observe(pane)
-function focusGraph(id){if(network())resetNet();choice.value=id;page=0;$('gMsg').textContent='';drawGraph()}
+function focusGraph(id){
+ $('inspector').scrollTop=0;choice.value=id;resetNet();$('gMsg').textContent='';drawGraph()
+}
 function drawGraph(){
-let o=byId(choice.value),mode=$('gType').value,web=$('web'),gal=$('gGallery')
-$('gTools').hidden=!network();web.classList.toggle('network',network())
-let list=mode==='near'?adjacent(o.id).map(byId):objects.filter(b=>b!==o&&(mode==='con'?b.con===o.con:photos.some(p=>p.id===b.id)))
-let pages=Math.max(1,Math.ceil(list.length/6));page%=pages
-let nodes=list.slice(page*6,page*6+6)
-web.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>'
-let svg=web.firstChild
-for(let j=0;j<135;j++)svg.insertAdjacentHTML('beforeend','<circle cx="'+(j*71.23%100)+'" cy="'+(j*j*17.31%100)+'" r=".15" fill="#bbdbff" opacity=".38"/>')
-if(network())paintNet();else{
-function node(b,x,y,center){
-let t=document.createElement('button'),icon=document.createElement('b'),p=photos.find(p=>p.id===b.id)
-t.className='gn'+(center?' centre':'');t.style.left=x+'%';t.style.top=y+'%';t.title=b.id+' · '+b.con
-if(p){let im=new Image();im.src=p.src;im.alt=b.id;icon.append(im)}else icon.textContent=b.id
-t.append(icon,b.name);t.onclick=()=>center?(p?zoom(p):$('gFile').click()):focusGraph(b.id);web.append(t)
+ createGraph()
+ if(cy){
+  if(!cy.nodes().length){addNode(choice.value,{x:0,y:0});expand(choice.value,true);fitNet()}
+  else cy.nodes().forEach(n=>n.style('background-image',imageFor(n.id())))
+  refreshSelection()
+ }
+ details()
 }
-node(o,50,50,true)
-nodes.forEach((b,i)=>{let a=2*Math.PI*i/nodes.length,x=50+34*Math.sin(a),y=50-34*Math.cos(a)
-svg.insertAdjacentHTML('beforeend','<line x1="50" y1="50" x2="'+x+'" y2="'+y+'" stroke="#659ba9" stroke-width=".28" stroke-dasharray="1 .7"/>');node(b,x,y,false)})
-let foot=document.createElement('button');foot.className='tiny';foot.style='position:absolute;bottom:6px;right:8px';foot.textContent=pages>1?'More · '+(page+1)+' / '+pages:list.length+' linked targets';foot.disabled=pages===1;foot.onclick=()=>{page++;drawGraph()};web.append(foot)}
-$('gCon').textContent=o.con+' / '+o.id;$('gName').textContent=o.name;$('gInfo').textContent=morph(o)+' · '+lpHint(o)+' · '+o.id+'. '+o.note
-$('labels').replaceChildren()
-for(let [k,v] of o.props||[]){let el=document.createElement('p');el.textContent=k+' · '+v;$('labels').append(el)}
-for(let id of adjacent(o.id))$('labels').append(button(relations.get(pairKey(o.id,id))+' · '+id,()=>{if(network()&&coords.has(id)){grow(id);drawGraph()}else focusGraph(id)}))
+$('gPlus').onclick=()=>changeZoom(1.25)
+$('gMinus').onclick=()=>changeZoom(.8)
+function changeZoom(f){if(cy)cy.zoom({level:cy.zoom()*f,renderedPosition:{x:cy.width()/2,y:cy.height()/2}})}
+$('gFit').onclick=fitNet
+$('gReset').onclick=()=>focusGraph(choice.value)
+$('gExpand').onclick=()=>expand(active)
+$('gUndo').onclick=()=>{let step=trail.pop();if(!step)return;for(let key of step.added)cy.getElementById(key).remove();inspect(step.id);routeLinks();fitNet()}
+new ResizeObserver(()=>{if(pane.clientWidth){drawGraph();fitNet()}}).observe(pane)
+function details(){
+ let isHub=hub(active),o=byId(choice.value),gal=$('gGallery')
+ $('gTarget').hidden=isHub;$('gCluster').hidden=!isHub
+ $('gCluster').replaceChildren()
+ if(isHub){
+  $('gCon').textContent='Constellation · '+members(active).length+' targets'
+  $('gName').textContent=active.slice(1)
+  for(let key of members(active)){
+   let b=button(byId(key).name+' · '+key,()=>cy.getElementById(key).length?inspect(key):focusGraph(key))
+   let photo=photos.find(p=>p.id===key)
+   if(photo){let im=new Image();im.src=photo.src;im.alt='';b.prepend(im)}
+   $('gCluster').append(b)
+  }
+  return
+ }
+ $('gCon').textContent=o.con+' / '+o.id;$('gName').textContent=o.name
+ $('gInfo').textContent=morph(o)+' · '+lpHint(o)+' · '+(o.w?o.w+'′':'Point source')
+ $('gCoord').textContent='RA '+o.r.toFixed(2)+'°  ·  Dec '+o.d.toFixed(2)+'°  (J2000)'
+ $('gNote').textContent=o.note||'No observing notes yet. Choose Edit target to add one.'
+ let sessions=cfg.logs.filter(s=>s.id===o.id)
+ $('gSessions').replaceChildren();$('gHistory').hidden=!sessions.length
+ $('gSummary').textContent='Logbook · '+sessions.length+' sessions · '+sessions.reduce((a,s)=>a+s.min,0)+' min'
+ for(let s of sessions){let row=document.createElement('p');row.textContent=s.day+' · '+s.min+' min · '+(s.notes||'No notes');$('gSessions').append(row)}
+ $('labels').replaceChildren()
+ for(let [k,v] of o.props||[]){let el=document.createElement('p');el.textContent=k+' · '+v;$('labels').append(el)}
+ for(let id of adjacent(o.id))$('labels').append(button(relations.get(pairKey(o.id,id))+' · '+id,()=>cy?.getElementById(id).length?inspect(id):focusGraph(id)))
 gal.replaceChildren()
 for(let p of photos.filter(p=>p.id===o.id)){let d=document.createElement('div'),z=document.createElement('button'),im=new Image(),del=document.createElement('button');im.src=p.src;im.alt='Enlarge '+o.id;z.append(im);z.onclick=()=>zoom(p);del.textContent='Remove';del.className='tiny';del.onclick=async()=>{if(confirm('Remove this copy from the graph?')){await tx('delete',p.key);await refresh()}};d.append(z,document.createElement('br'),del);gal.append(d)}
 }
@@ -844,6 +875,6 @@ $('graphRestore').onchange=async e=>{
  }catch(err){$('gResult').textContent=err.message}finally{e.target.value=''}
 }
 
-drawGraph();refresh()
+window.updateGraphPanel=()=>{drawGraph();fitNet()};drawGraph();refresh()
 }
 </script></html>
